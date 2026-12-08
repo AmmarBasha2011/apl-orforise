@@ -1,0 +1,20 @@
+{
+  "name": "orforise",
+  "package": "ORForise",
+  "version": "1.0.0",
+  "title": "مكتبة orforise — مكتبة ORForise للغة APL للغة APL",
+  "description": "مكتبة ORForise للغة APL. كلمات عربية للغة APL تلف حزمة ORForise.",
+  "entry": "orforise_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ORForise"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "orforise"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-orforise"
+}
